@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "homeTitle": "Rian Bayu Ananda | Front-End Developer",
+    "homeDescription": "Portfolio of Rian Bayu Ananda, a front-end developer with a System Analyst background. Vue 3, React, TypeScript and interactive web experiences.",
+    "projectsTitle": "Projects | Rian Bayu Ananda",
+    "projectsDescription": "Professional, collaborative and personal projects by Rian Bayu Ananda, from WebGL landing pages to insurance back offices.",
+    "resumeTitle": "Resume | Rian Bayu Ananda",
+    "resumeDescription": "Resume of Rian Bayu Ananda: experience, skills, selected projects, education and contact.",
+    "recruiterTitle": "Recruiter summary | Rian Bayu Ananda",
+    "notFoundTitle": "Page not found | Rian Bayu Ananda"
+  },
+  "a11y": {
+    "skip": "Skip to main content",
+    "mainNav": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Back to home",
+    "external": "(opens another site)",
+    "heroVisual": "3D illustration: flow-diagram panels assembling into an interface screen"
+  },
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "expertise": "Expertise",
+    "projects": "Projects",
+    "github": "GitHub",
+    "contact": "Contact",
+    "resume": "Resume"
+  },
+  "prefs": {
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "Follow system",
+    "toLight": "Use light theme",
+    "toDark": "Use dark theme",
+    "language": "Language",
+    "switchLanguage": "switch to Indonesian",
+    "mode": "View mode",
+    "experience": "Experience mode",
+    "recruiter": "Recruiter mode",
+    "toRecruiter": "Switch to Recruiter mode",
+    "toExperience": "Switch to Experience mode",
+    "recruiterHint": "Concise, no animation"
+  },
+  "actions": {
+    "downloadCv": "Download CV",
+    "viewProjects": "View projects",
+    "contact": "Contact",
+    "copyEmail": "Copy email",
+    "copied": "Email copied",
+    "copyFailed": "Couldn’t copy. Email: {{email}}",
+    "share": "Share",
+    "shared": "Link copied",
+    "print": "Print resume",
+    "viewCaseStudy": "View case study",
+    "viewDetail": "View details",
+    "allProjects": "All projects",
+    "backToProjects": "Back to projects",
+    "previous": "Previous project",
+    "next": "Next project",
+    "openGithub": "Open GitHub",
+    "openLinkedin": "Open LinkedIn",
+    "sendEmail": "Send an email",
+    "backToTop": "Back to top",
+    "commandPalette": "Search and navigate",
+    "openResume": "Open resume",
+    "goHome": "Go home"
+  },
+  "status": {
+    "available": "Available"
+  },
+  "hero": {
+    "eyebrowA11y": "Work status",
+    "scrollHint": "Scroll to watch the diagram become an interface"
+  },
+  "overview": {
+    "title": "At a glance",
+    "focus": "Focus",
+    "focusValue": "Web interfaces, API integration and interactive experiences",
+    "experience": "Experience",
+    "education": "Education",
+    "stack": "Main stack"
+  },
+  "about": {
+    "title": "About me",
+    "valuesTitle": "What I hold on to at work",
+    "avatarAlt": "Illustrated avatar of Rian Bayu Ananda"
+  },
+  "experience": {
+    "title": "From process analysis to interfaces",
+    "lead": "Work and organisational experience, most recent first.",
+    "work": "Work",
+    "organization": "Organisation",
+    "relatedProjects": "Related projects",
+    "tools": "Tools and technologies",
+    "showMore": "Show details",
+    "showLess": "Hide details"
+  },
+  "expertise": {
+    "title": "Skills with evidence",
+    "lead": "Pick a skill to see the projects or roles where I used it.",
+    "usedIn": "Used in",
+    "learned": "Studied",
+    "noProject": "From the role",
+    "pick": "Pick a skill above to see the evidence."
+  },
+  "projects": {
+    "title": "Selected projects",
+    "lead": "The work that best shows how I build interfaces.",
+    "pageTitle": "All projects",
+    "pageLead": "Professional, collaborative and personal projects. Internal company details are not shown.",
+    "filterLabel": "Filter projects",
+    "all": "All",
+    "professional": "Professional",
+    "collaborative": "Collaborative",
+    "personal": "Personal",
+    "role": "Role",
+    "period": "Period",
+    "stack": "Technology",
+    "count_one": "{{count}} project",
+    "count_other": "{{count}} projects",
+    "visualNote": "Project illustration, not a screenshot."
+  },
+  "caseStudy": {
+    "overview": "Overview",
+    "background": "Background",
+    "problem": "Problem",
+    "objectives": "Objectives",
+    "role": "Role and contribution",
+    "approach": "Technical approach",
+    "challenges": "Challenges and solutions",
+    "challenge": "Challenge",
+    "solution": "Solution",
+    "stack": "Technology",
+    "links": "Links",
+    "related": "Related projects",
+    "confidential": "Company source code, data and internal documents are not shown."
+  },
+  "github": {
+    "title": "Selected repositories",
+    "lead": "Public repositories behind the projects above. A curated list, with no aggregate statistics.",
+    "curated": "Curated {{date}}",
+    "profile": "View GitHub profile"
+  },
+  "education": {
+    "title": "Education and certificates",
+    "gpa": "GPA",
+    "certificates": "Certificates"
+  },
+  "workflow": {
+    "title": "How I work",
+    "lead": "The flow I follow on every project. Pick a stage to see where that experience comes from.",
+    "evidence": "From"
+  },
+  "contact": {
+    "title": "Have a role or an interface project? Let’s talk.",
+    "lead": "Email is the fastest way to reach me. I’m also active on LinkedIn.",
+    "email": "Email",
+    "location": "Location"
+  },
+  "footer": {
+    "tagline": "Front-End Developer with a System Analyst background.",
+    "rights": "Built with React, TypeScript and Three.js."
+  },
+  "resume": {
+    "summary": "Summary",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Selected projects",
+    "education": "Education",
+    "certificates": "Certificates",
+    "contact": "Contact",
+    "recruiterIntro": "A concise version for recruiters and hiring managers. Everything important on one page."
+  },
+  "notFound": {
+    "title": "This page doesn’t exist",
+    "text": "The address may have a typo, or the page has moved."
+  },
+  "palette": {
+    "placeholder": "Type to find a section, project or command",
+    "empty": "Nothing matches.",
+    "sections": "Sections",
+    "projects": "Projects",
+    "actions": "Commands",
+    "links": "Links"
+  }
+}

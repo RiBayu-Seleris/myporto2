@@ -1,0 +1,6 @@
+dist
+dist-ssr
+dist-artifact
+node_modules
+package-lock.json
+public

@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "homeTitle": "Rian Bayu Ananda | Front-End Developer",
+    "homeDescription": "Portfolio Rian Bayu Ananda, front-end developer berlatar System Analyst. Vue 3, React, TypeScript, dan pengalaman web interaktif.",
+    "projectsTitle": "Proyek | Rian Bayu Ananda",
+    "projectsDescription": "Proyek profesional, kolaborasi, dan personal Rian Bayu Ananda, dari landing page WebGL sampai backoffice asuransi.",
+    "resumeTitle": "Resume | Rian Bayu Ananda",
+    "resumeDescription": "Resume Rian Bayu Ananda: pengalaman, keahlian, proyek pilihan, pendidikan, dan kontak.",
+    "recruiterTitle": "Ringkasan untuk recruiter | Rian Bayu Ananda",
+    "notFoundTitle": "Halaman tidak ditemukan | Rian Bayu Ananda"
+  },
+  "a11y": {
+    "skip": "Lewati ke konten utama",
+    "mainNav": "Navigasi utama",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "home": "Kembali ke beranda",
+    "external": "(membuka situs lain)",
+    "heroVisual": "Ilustrasi 3D: panel diagram alur yang tersusun menjadi layar antarmuka"
+  },
+  "nav": {
+    "about": "Tentang",
+    "experience": "Pengalaman",
+    "expertise": "Keahlian",
+    "projects": "Proyek",
+    "github": "GitHub",
+    "contact": "Kontak",
+    "resume": "Resume"
+  },
+  "prefs": {
+    "theme": "Tema",
+    "light": "Terang",
+    "dark": "Gelap",
+    "system": "Ikuti sistem",
+    "toLight": "Pakai tema terang",
+    "toDark": "Pakai tema gelap",
+    "language": "Bahasa",
+    "switchLanguage": "ganti ke bahasa Inggris",
+    "mode": "Mode tampilan",
+    "experience": "Mode Experience",
+    "recruiter": "Mode Recruiter",
+    "toRecruiter": "Pindah ke mode Recruiter",
+    "toExperience": "Pindah ke mode Experience",
+    "recruiterHint": "Ringkas, tanpa animasi"
+  },
+  "actions": {
+    "downloadCv": "Download CV",
+    "viewProjects": "Lihat proyek",
+    "contact": "Hubungi",
+    "copyEmail": "Salin email",
+    "copied": "Email disalin",
+    "copyFailed": "Tidak bisa menyalin. Email: {{email}}",
+    "share": "Bagikan",
+    "shared": "Tautan disalin",
+    "print": "Cetak resume",
+    "viewCaseStudy": "Lihat case study",
+    "viewDetail": "Lihat detail",
+    "allProjects": "Semua proyek",
+    "backToProjects": "Kembali ke proyek",
+    "previous": "Proyek sebelumnya",
+    "next": "Proyek berikutnya",
+    "openGithub": "Buka GitHub",
+    "openLinkedin": "Buka LinkedIn",
+    "sendEmail": "Kirim email",
+    "backToTop": "Kembali ke atas",
+    "commandPalette": "Cari dan navigasi",
+    "openResume": "Buka resume",
+    "goHome": "Ke beranda"
+  },
+  "status": {
+    "available": "Available"
+  },
+  "hero": {
+    "eyebrowA11y": "Status kerja",
+    "scrollHint": "Gulir untuk melihat diagram menjadi antarmuka"
+  },
+  "overview": {
+    "title": "Sekilas",
+    "focus": "Fokus",
+    "focusValue": "Antarmuka web, integrasi API, dan pengalaman interaktif",
+    "experience": "Pengalaman",
+    "education": "Pendidikan",
+    "stack": "Stack utama"
+  },
+  "about": {
+    "title": "Tentang saya",
+    "valuesTitle": "Yang saya pegang saat bekerja",
+    "avatarAlt": "Avatar ilustrasi Rian Bayu Ananda"
+  },
+  "experience": {
+    "title": "Dari analisis proses sampai antarmuka",
+    "lead": "Pengalaman kerja dan organisasi, terbaru di atas.",
+    "work": "Pekerjaan",
+    "organization": "Organisasi",
+    "relatedProjects": "Proyek terkait",
+    "tools": "Alat dan teknologi",
+    "showMore": "Tampilkan rincian",
+    "showLess": "Sembunyikan rincian"
+  },
+  "expertise": {
+    "title": "Keahlian yang ada buktinya",
+    "lead": "Pilih satu keahlian untuk melihat proyek atau peran tempat saya memakainya.",
+    "usedIn": "Dipakai di",
+    "learned": "Pernah dipelajari",
+    "noProject": "Dari peran",
+    "pick": "Pilih keahlian di atas untuk melihat buktinya."
+  },
+  "projects": {
+    "title": "Proyek pilihan",
+    "lead": "Pekerjaan yang paling menggambarkan cara saya membangun antarmuka.",
+    "pageTitle": "Semua proyek",
+    "pageLead": "Proyek profesional, kolaborasi, dan personal. Detail internal perusahaan tidak ditampilkan.",
+    "filterLabel": "Saring proyek",
+    "all": "Semua",
+    "professional": "Profesional",
+    "collaborative": "Kolaborasi",
+    "personal": "Personal",
+    "role": "Peran",
+    "period": "Periode",
+    "stack": "Teknologi",
+    "count_one": "{{count}} proyek",
+    "count_other": "{{count}} proyek",
+    "visualNote": "Ilustrasi proyek, bukan tangkapan layar."
+  },
+  "caseStudy": {
+    "overview": "Ringkasan",
+    "background": "Latar belakang",
+    "problem": "Masalah",
+    "objectives": "Tujuan",
+    "role": "Peran dan kontribusi",
+    "approach": "Pendekatan teknis",
+    "challenges": "Tantangan dan solusi",
+    "challenge": "Tantangan",
+    "solution": "Solusi",
+    "stack": "Teknologi",
+    "links": "Tautan",
+    "related": "Proyek terkait",
+    "confidential": "Kode sumber, data, dan dokumen internal perusahaan tidak ditampilkan."
+  },
+  "github": {
+    "title": "Repositori pilihan",
+    "lead": "Repositori publik yang berkaitan dengan proyek di atas. Daftar dikurasi, tanpa statistik agregat.",
+    "curated": "Dikurasi {{date}}",
+    "profile": "Lihat profil GitHub"
+  },
+  "education": {
+    "title": "Pendidikan dan sertifikasi",
+    "gpa": "IPK",
+    "certificates": "Sertifikasi"
+  },
+  "workflow": {
+    "title": "Cara saya bekerja",
+    "lead": "Alur yang saya pakai di setiap proyek. Pilih satu tahap untuk melihat dari mana pengalaman itu datang.",
+    "evidence": "Dari"
+  },
+  "contact": {
+    "title": "Punya posisi atau proyek antarmuka? Mari bicara.",
+    "lead": "Cara tercepat menghubungi saya adalah lewat email. Saya juga aktif di LinkedIn.",
+    "email": "Email",
+    "location": "Lokasi"
+  },
+  "footer": {
+    "tagline": "Front-End Developer berlatar System Analyst.",
+    "rights": "Dibuat dengan React, TypeScript, dan Three.js."
+  },
+  "resume": {
+    "summary": "Ringkasan",
+    "experience": "Pengalaman",
+    "skills": "Keahlian",
+    "projects": "Proyek pilihan",
+    "education": "Pendidikan",
+    "certificates": "Sertifikasi",
+    "contact": "Kontak",
+    "recruiterIntro": "Versi ringkas untuk recruiter dan hiring manager. Semua informasi penting ada di satu halaman."
+  },
+  "notFound": {
+    "title": "Halaman ini tidak ada",
+    "text": "Alamatnya mungkin salah ketik atau halamannya sudah dipindah."
+  },
+  "palette": {
+    "placeholder": "Ketik untuk mencari bagian, proyek, atau perintah",
+    "empty": "Tidak ada yang cocok.",
+    "sections": "Bagian",
+    "projects": "Proyek",
+    "actions": "Perintah",
+    "links": "Tautan"
+  }
+}

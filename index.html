@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f6f9" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      // Set the theme before first paint (no flash). Mirrors src/features/theme/theme.ts.
+      ;(function () {
+        try {
+          var s = JSON.parse(localStorage.getItem('rba-prefs') || '{}').state || {}
+          var t =
+            s.theme === 'light' || s.theme === 'dark'
+              ? s.theme
+              : matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+          document.documentElement.dataset.theme = t
+        } catch (e) {}
+      })()
+    </script>
+    <!--app-head-->
+  </head>
+  <body>
+    <div id="root"><!--app-html--></div>
+    <noscript
+      ><style>
+        .hero-in {
+          animation: none;
+        }
+      </style></noscript
+    >
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

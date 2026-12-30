@@ -71,7 +71,7 @@ export default function ProjectsPage() {
             >
               <Link
                 to={to(`/projects/${p.slug}`)}
-                className="panel group flex h-full flex-col overflow-hidden transition-colors hover:border-blue"
+                className="panel spotlight group flex h-full flex-col overflow-hidden transition-colors hover:border-blue"
               >
                 <ProjectVisual kind={p.visual} className="border-b border-line" />
                 <div className="flex flex-1 flex-col p-5">

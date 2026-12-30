@@ -10,6 +10,8 @@ export default defineConfig({
   fullyParallel: false,
   workers: 1,
   retries: 0,
+  // Visual baselines are per OS and browser; write missing ones instead of failing on a new machine.
+  updateSnapshots: 'missing',
   reporter: [['list']],
   use: {
     baseURL: 'http://localhost:4173',

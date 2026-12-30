@@ -78,8 +78,11 @@ export function Hero() {
       aria-labelledby="hero-title"
       className={`relative ${tall ? 'lg:h-[175vh]' : ''}`}
     >
-      <div className={`grid-bg ${tall ? 'lg:sticky lg:top-0' : ''} flex min-h-[100svh] items-center`}>
-        <div className="container-x grid items-center gap-8 pt-28 pb-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-6 lg:pt-24">
+      <div
+        className={`grid-bg grain relative overflow-hidden ${tall ? 'lg:sticky lg:top-0' : ''} flex min-h-[100svh] items-center`}
+      >
+        <div className="aurora" aria-hidden />
+        <div className="container-x relative z-10 grid items-center gap-8 pt-28 pb-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-6 lg:pt-24">
           <div className="max-w-xl">
             {profile.available && (
               <p
@@ -91,7 +94,10 @@ export function Hero() {
                 {t('status.available')}
               </p>
             )}
-            <h1 id="hero-title" className="mt-5 text-3xl font-extrabold">
+            <h1
+              id="hero-title"
+              className={`mt-5 text-3xl font-extrabold lg:text-[clamp(3.5rem,5vw,4.75rem)] ${motionAllowed ? 'text-sheen' : ''}`}
+            >
               {profile.name}
             </h1>
             <p className="hero-in mt-3 text-lg font-semibold" style={{ animationDelay: '120ms' }}>

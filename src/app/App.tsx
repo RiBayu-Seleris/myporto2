@@ -6,6 +6,7 @@ import i18n from '@/lib/i18n'
 import { langFromPath } from '@/lib/content'
 import { scrollToId, scrollToTop } from '@/lib/scroll'
 import { useDocumentMeta } from '@/hooks/useDocumentMeta'
+import { useSpotlight } from '@/hooks/useSpotlight'
 import { useThemeEffect } from '@/features/theme/theme'
 import { usePrefs } from '@/features/preferences/store'
 import { SmoothScroll } from '@/features/motion/SmoothScroll'
@@ -43,6 +44,7 @@ function Shell() {
   useLangFromUrl()
   useThemeEffect()
   useDocumentMeta()
+  useSpotlight()
   const { t } = useTranslation()
   useEffect(() => {
     void usePrefs.persist.rehydrate()

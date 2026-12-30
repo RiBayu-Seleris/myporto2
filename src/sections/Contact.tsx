@@ -18,9 +18,10 @@ export function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-title"
-      className="relative overflow-hidden border-t border-line bg-[var(--contact-bg)] text-[var(--contact-ink)]"
+      className="grain relative overflow-hidden border-t border-line bg-[var(--contact-bg)] text-[var(--contact-ink)]"
     >
-      <div className="container-x py-24 lg:py-32">
+      <div className="aurora" aria-hidden />
+      <div className="container-x relative z-10 py-24 lg:py-32">
         {profile.available && (
           <p className="inline-flex items-center gap-2 rounded-sm border border-current/30 px-3 py-1.5 text-sm">
             <span className="size-2 rounded-full bg-current" aria-hidden />

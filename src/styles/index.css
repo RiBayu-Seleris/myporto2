@@ -388,3 +388,161 @@ html.lenis body {
 .hero-in {
   animation: hero-in 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
+
+/* ---------- Expressive layer ----------
+   Everything below is decoration: transform/opacity animations only, static textures, and
+   nothing that blocks reading. Reduced motion stops the animations (see the rule above). */
+
+/* Soft colour fields behind the hero and contact band. Blurred gradients, moved with transforms. */
+.aurora {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+.aurora::before,
+.aurora::after {
+  content: '';
+  position: absolute;
+  width: 60vmax;
+  height: 60vmax;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: var(--aurora-strength, 0.16);
+  will-change: transform;
+}
+.aurora::before {
+  background: radial-gradient(closest-side, var(--blue), transparent);
+  top: -25vmax;
+  right: -18vmax;
+  animation: aurora-a 22s ease-in-out infinite alternate;
+}
+.aurora::after {
+  background: radial-gradient(closest-side, var(--signal), transparent);
+  bottom: -32vmax;
+  left: -20vmax;
+  opacity: calc(var(--aurora-strength, 0.16) * 0.7);
+  animation: aurora-b 26s ease-in-out infinite alternate;
+}
+:root[data-theme='dark'] .aurora {
+  --aurora-strength: 0.28;
+}
+@keyframes aurora-a {
+  to {
+    transform: translate3d(-12vmax, 10vmax, 0) scale(1.15);
+  }
+}
+@keyframes aurora-b {
+  to {
+    transform: translate3d(14vmax, -8vmax, 0) scale(0.9);
+  }
+}
+
+/* Film grain: a static SVG noise tile, so it costs nothing per frame. */
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+:root[data-theme='dark'] .grain::after {
+  opacity: 0.08;
+}
+
+/* The WebGL hero fades into the page instead of sitting in a box. */
+.scene-mask {
+  -webkit-mask-image: radial-gradient(closest-side, #000 58%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 58%, transparent 100%);
+}
+
+/* Animated gradient on the hero name; the text stays solid ink when gradients or motion are off. */
+.text-sheen {
+  background: linear-gradient(
+    100deg,
+    var(--ink) 0%,
+    var(--ink) 38%,
+    var(--blue) 50%,
+    var(--signal) 56%,
+    var(--ink) 68%,
+    var(--ink) 100%
+  );
+  background-size: 260% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  /* Two passes, then it rests, so the heading is not repainted forever. */
+  animation: sheen 3.2s cubic-bezier(0.65, 0, 0.35, 1) 0.9s 2 both;
+}
+@keyframes sheen {
+  to {
+    background-position: 0% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .text-sheen {
+    background: none;
+    color: var(--ink);
+  }
+}
+@media (forced-colors: active) {
+  .text-sheen {
+    background: none;
+    color: CanvasText;
+  }
+}
+
+/* Pointer-following light on cards (fine pointers only). --mx/--my are set by useSpotlight. */
+.spotlight {
+  position: relative;
+  isolation: isolate;
+}
+.spotlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 300ms ease;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--blue) 16%, transparent),
+    transparent 60%
+  );
+}
+.spotlight::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 300ms ease;
+  padding: 1px;
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--blue) 75%, transparent),
+    transparent 70%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+}
+@media (hover: hover) and (pointer: fine) {
+  .spotlight:hover::before,
+  .spotlight:hover::after {
+    opacity: 1;
+  }
+}

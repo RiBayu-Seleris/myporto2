@@ -20,6 +20,7 @@ function readColors(): SceneColors {
   const s = getComputedStyle(document.documentElement)
   const v = (n: string) => s.getPropertyValue(n).trim() || '#888'
   return {
+    paper: v('--paper'),
     surface: v('--surface'),
     blue: v('--blue'),
     signal: v('--signal'),
@@ -69,7 +70,8 @@ export function HeroVisual({ progress, enabled, play2d, onInvalidate }: Props) {
   const [assembled, setAssembled] = useState(false)
   useEffect(() => {
     if (!play2d) return
-    const id = window.setTimeout(() => setAssembled(true), 700)
+    // Let the data dots run along the flow for a moment, then assemble the interface.
+    const id = window.setTimeout(() => setAssembled(true), 2400)
     return () => window.clearTimeout(id)
   }, [play2d])
 
@@ -125,7 +127,7 @@ export function HeroVisual({ progress, enabled, play2d, onInvalidate }: Props) {
       {canRender && colors && (
         <Suspense fallback={null}>
           <div
-            className={`absolute inset-0 transition-opacity duration-700 ${ready ? 'opacity-100' : 'opacity-0'}`}
+            className={`scene-mask absolute inset-0 transition-opacity duration-700 ${ready ? 'opacity-100' : 'opacity-0'}`}
           >
             <HeroScene
               progress={progress}

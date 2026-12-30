@@ -39,10 +39,30 @@ An inline script in `index.html` applies the theme before first paint, so there 
 ## Hero visual
 
 - Desktop (≥1024px, motion allowed): a three.js scene (`components/three/HeroScene.tsx`) that turns a process
-  flow into an interface as you scroll. It loads with `requestIdleCallback`, renders on demand only, and stops
-  when the hero is off screen.
-- Phones and reduced motion: a 2D SVG version of the same idea (`FlowFallback.tsx`) with CSS transforms only.
+  flow into an interface as you scroll. It loads with `requestIdleCallback` and stops rendering when the hero
+  is off screen. What it uses:
+  - Physically based materials: frosted glass (transmission and a procedural roughness map), a thin-film
+    iridescent panel, and a clearcoat over metallic flakes (procedural normal map) on the accent panel.
+  - Image-based lighting from three.js's procedural `RoomEnvironment` (no HDRI download), a pointer-following
+    spot light, and a baked contact shadow.
+  - GPU particles (`shaders.ts`): positions are computed in the vertex shader, travelling along the connectors
+    and then drifting as a cloud once the interface assembles.
+  - A procedural atmosphere behind the scene (fbm noise and soft light shafts).
+  - Post-processing: MSAA render target, bloom, tone mapping (ACES in dark, Khronos PBR Neutral in light),
+    then one pass for chromatic aberration, split-tone colour grade, vignette and film grain.
+  - Adaptive quality: when frames get slow, resolution steps down from 1.75× to 1×, then bloom turns off.
+  - A cinematic camera that moves from a low three-quarter view of the flow to a front view of the interface.
+- Phones and reduced motion: a 2D SVG version (`FlowFallback.tsx`) with data dots that travel along the
+  connectors, then the panels assemble with CSS transforms. No three.js is downloaded.
 - Shared geometry lives in `components/three/layout.ts`, so both versions show the same diagram.
+
+## Expressive layer (all devices)
+
+- `.aurora`: blurred colour fields behind the hero and contact band, moved with transforms only.
+- `.grain`: a static SVG noise texture.
+- `.text-sheen`: a gradient that sweeps across the hero name twice, then rests (off with reduced motion).
+- `.spotlight` + `useSpotlight`: a light and border glow that follows a mouse pointer on cards, updated at
+  most once per frame by a single page-level listener.
 
 ## Internationalisation
 

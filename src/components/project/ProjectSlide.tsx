@@ -15,7 +15,7 @@ export function ProjectSlide({ project, index, total }: { project: Project; inde
     <article
       aria-roledescription="slide"
       aria-label={`${index + 1} / ${total}: ${L(project.name, lang)}`}
-      className="panel grid w-full shrink-0 gap-6 overflow-hidden p-5 md:p-8 lg:w-[min(1080px,82vw)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-center lg:gap-10"
+      className="panel spotlight grid w-full shrink-0 gap-6 overflow-hidden p-5 md:p-8 lg:w-[min(1080px,82vw)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-center lg:gap-10"
     >
       <div className="order-2 lg:order-1">
         <div className="flex flex-wrap items-center gap-2">

@@ -33,7 +33,7 @@ export function Expertise() {
           {skillGroups.map((g, gi) => (
             <li
               key={g.id}
-              className={`panel flex flex-col p-6 ${SPANS[g.id] ?? ''} ${gi === 0 ? 'grid-bg' : ''}`}
+              className={`panel spotlight flex flex-col p-6 ${SPANS[g.id] ?? ''} ${gi === 0 ? 'grid-bg' : ''}`}
             >
               <h3 className="text-lg">{L(g.title, lang)}</h3>
               <p className="mt-1 text-sm text-steel">{L(g.description, lang)}</p>

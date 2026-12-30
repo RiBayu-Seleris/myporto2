@@ -14,7 +14,7 @@ export function Education() {
           {t('education.title')}
         </h2>
         <div className="mt-10 grid gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-          <article className="panel grid-bg p-6 md:p-8">
+          <article className="panel spotlight grid-bg p-6 md:p-8">
             <GraduationCap size={28} aria-hidden className="text-blue" />
             <h3 className="mt-5 text-xl">{education.school}</h3>
             <p className="mt-1">{L(education.degree, lang)}</p>

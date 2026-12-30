@@ -97,7 +97,7 @@ export function Experience() {
                       className="absolute top-8 bottom-[-14px] left-[6px] w-0.5 rounded-full bg-line lg:hidden"
                     />
                   )}
-                  <article className="panel p-6 md:p-8">
+                  <article className="panel spotlight p-6 md:p-8">
                     <header className="flex flex-wrap items-start justify-between gap-3">
                       <div>
                         <p className="text-sm text-steel">

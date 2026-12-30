@@ -1,5 +1,29 @@
 # QA report
 
+## Update 2026-12-29: expressive hero and effects
+
+| Check                                                         | Result                                                                                          |
+| ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| TypeScript, ESLint, Prettier                                  | Pass                                                                                            |
+| Unit tests                                                    | 15 of 15 pass                                                                                   |
+| End-to-end tests                                              | 64 pass (now including 16 visual regression screenshots), 2 skipped by design                   |
+| Lighthouse mobile, home (2 runs)                              | Performance 100, Accessibility 100, Best Practices 100, SEO 100; LCP 0.8 s, TBT 10–20 ms, CLS 0 |
+| Lighthouse mobile, /projects                                  | 100 / 100 / 100 / 100                                                                           |
+| Lighthouse desktop, home (2 runs)                             | 100 / 100 / 100 / 100                                                                           |
+| Console errors and CSP violations (desktop with WebGL, phone) | None                                                                                            |
+
+Notes:
+
+- Phones still download no three.js; the new effects there are CSS and SVG only.
+- The three.js chunk grew from 233 KB to 252 KB gzip (post-processing passes and procedural textures).
+  It loads only on desktop, after the page is idle, so Lighthouse does not see the scene start.
+- Frame rate of the WebGL scene was not measured on real hardware; the test machine renders WebGL in software.
+  The adaptive-quality code lowers resolution and then turns bloom off if frames are slow.
+- Visual baselines were made on Linux headless Chromium. On another OS, missing baselines are written on the
+  first run.
+
+## Original report (2026-12-20)
+
 Date: 2026-12-20. All results below come from the production build (`npm run build`) served with
 `npm run preview`, which mimics Cloudflare Pages (per-route HTML, 404 page, `_headers` including the
 Content-Security-Policy). Checks ran in a Linux cloud container with headless Chromium.
